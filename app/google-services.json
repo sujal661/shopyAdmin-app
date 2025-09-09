@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "771438275215",
+    "project_id": "shopy-app-162b1",
+    "storage_bucket": "shopy-app-162b1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:771438275215:android:d5a7f2398644eebd425efa",
+        "android_client_info": {
+          "package_name": "com.example.shoppyadmin"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBwtCQOS4XooGFrCkFvlkHOm6x5eMmyjiI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:771438275215:android:0c3dc2eb8e70bed2425efa",
+        "android_client_info": {
+          "package_name": "com.example.shopy"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBwtCQOS4XooGFrCkFvlkHOm6x5eMmyjiI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
